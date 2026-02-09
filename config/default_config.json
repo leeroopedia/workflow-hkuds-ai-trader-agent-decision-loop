@@ -1,0 +1,48 @@
+{
+  "agent_type": "BaseAgent",
+  "market": "us",
+  "date_range": {
+    "init_date": "2025-10-01",
+    "end_date": "2025-10-21"
+  },
+  "models": [
+    {
+      "name": "gpt-4o",
+      "basemodel": "openai/gpt-4o",
+      "signature": "gpt-4o",
+      "enabled": true,
+      "openai_base_url": null,
+      "openai_api_key": null
+    },
+    {
+      "name": "claude-3.7-sonnet",
+      "basemodel": "anthropic/claude-3.7-sonnet",
+      "signature": "claude-3.7-sonnet",
+      "enabled": false,
+      "openai_base_url": null,
+      "openai_api_key": null
+    },
+    {
+      "name": "deepseek-chat-v3.1",
+      "basemodel": "deepseek/deepseek-chat-v3.1",
+      "signature": "deepseek-chat-v3.1",
+      "enabled": false
+    }
+  ],
+  "agent_config": {
+    "max_steps": 30,
+    "max_retries": 3,
+    "base_delay": 1.0,
+    "initial_cash": 10000.0,
+    "verbose": false
+  },
+  "mcp_config": {
+    "math_port": 8000,
+    "search_port": 8004,
+    "trade_port": 8002,
+    "price_port": 8003
+  },
+  "log_config": {
+    "log_path": "./data/agent_data"
+  }
+}
